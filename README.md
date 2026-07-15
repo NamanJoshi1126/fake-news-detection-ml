@@ -42,3 +42,6 @@ Both trained models achieved approximately 99% accuracy on the test dataset.
 ## Note
 
 This model detects patterns learned from its training data. Its prediction is not a substitute for professional fact-checking.
+## Acknowledgement
+
+This project was adapted and extended from a public Fake News Detection reference implementation, with additional EDA, evaluation visualizations, interactive prediction, and documentation.
